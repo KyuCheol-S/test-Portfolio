@@ -14,13 +14,7 @@ nav a.active {
 :root {
   --point: #3B5BDB;
 }
-h2 {
-  color :var(--point)
-}
 
-a:hover {
-  color: var(--point)
-}
 body {
   max-width: 720px;
   margin: 0 auto;
@@ -37,12 +31,13 @@ nav {
 h1 {
   font-size: 32px;
   margin-bottom: 8px;
-  color:var(--point)
+  color:var(--point);
 }
 
 h2 {
   font-size: 22px;
   margin-top: 48px;
+  color :var(--point);
 }
 
 a {
@@ -52,6 +47,7 @@ a {
 
 a:hover {
   text-decoration: underline;
+  color: var(--point);
 }
 
 section {
@@ -61,7 +57,7 @@ section {
 footer {
   margin-top: 80px;
   font-size: 14px;
-  color: var(--point)
+  color: var(--point);
 }
 .card {
   background: #f5f5f7;
