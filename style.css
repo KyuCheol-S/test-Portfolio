@@ -7,7 +7,7 @@ header {
 }
 
 nav a.active {
-  color: green;
+  color: var(--point);
   font-weight: bold;
 }
 
@@ -15,11 +15,11 @@ nav a.active {
   --point: #3B5BDB;
 }
 h2 {
-  color :#33c27f
+  color :var(--point)
 }
 
 a:hover {
-  color: #33c27f;
+  color: var(--point)
 }
 body {
   max-width: 720px;
@@ -37,7 +37,7 @@ nav {
 h1 {
   font-size: 32px;
   margin-bottom: 8px;
-  color:#33c27f
+  color:var(--point)
 }
 
 h2 {
@@ -61,7 +61,7 @@ section {
 footer {
   margin-top: 80px;
   font-size: 14px;
-  color: #33c27f;
+  color: var(--point)
 }
 .card {
   background: #f5f5f7;
@@ -111,4 +111,5 @@ footer {
 .button:hover {
   text-decoration: none;
   opacity: 0.9;
+  color: white;
 }
